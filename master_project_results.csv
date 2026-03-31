@@ -1,0 +1,11 @@
+Model,Accuracy,F1-Score,MCC,Short
+SVM + PCA (Optimized),0.8354,0.7976,0.6767,"Classical SVM
+(Baseline)"
+Basic QSVM,0.7637,0.763,0.521,"Basic QSVM
+(reps=2)"
+"Advanced QSVM (reps=2,full)",0.7637,0.7133,0.5382,"Advanced QSVM
+(reps=2, full)"
+Advanced QSVM + ZNE,0.9,0.875,0.8112,"Advanced QSVM
++ ZNE"
+Hybrid NQE+QSVC,0.8987,0.881,0.8004,"Hybrid NQE
++ QSVC"
